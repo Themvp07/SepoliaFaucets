@@ -21,3 +21,5 @@ https://learnweb3.io/faucets/
 https://faucet.triangleplatform.com/
 
 https://www.ethereum-ecosystem.com/faucets/optimism-sepolia
+
+https://sellpolia.com/faucet
